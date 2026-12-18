@@ -113,7 +113,7 @@ Built for a 24-hour hackathon (Hackulus 2026).
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=VINOTH-RAJ-M&theme=tokyonight&hide_border=true"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2c5364&height=200&section=header&text=Vinoth%20Raj&fontSize=60&fontColor=ffffff" width="100%"/>
 
 </div>
 
