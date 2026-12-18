@@ -1,7 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vinoth%20Raj&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Data%20Analyst&descAlignY=58&descSize=20" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF5&center=true&vCenter=true&width=650&lines=Final-Year+B.Tech+AI+%26+ML+Student;Data+Analytics+%7C+Data+Science+%7C+Python;Building+practical+AI+solutions;Open+to+fresher+roles" alt="Typing SVG" />
