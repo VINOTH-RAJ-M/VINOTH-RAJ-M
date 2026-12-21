@@ -27,6 +27,7 @@
 - Completed **Data Science and Python with Machine Learning** training at **Rinex** (3 months)
 - Open-source contributor at **hushh-labs**
 - Open to fresher roles in **Data Analytics, Data Science and AI/ML**
+- Portfolio Link https://vinothraj-portfolio.netlify.app/
 
 </td>
 </tr>
